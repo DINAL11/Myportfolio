@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dinal Dholiya — Data</title>
+  <meta name="description" content="Dinal Dholiya, software engineer. SQL, Python, and reporting pipelines.">
+  <meta name="theme-color" content="#071018">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css?v=1">
+</head>
+<body>
+  <video class="bg" autoplay muted loop playsinline poster="../wallpapers/dark.jpg" aria-hidden="true">
+    <source src="../wallpapers/dark.mp4" type="video/mp4">
+  </video>
+  <div class="shade" aria-hidden="true"></div>
+  <main class="page">
+    <header class="top">
+      <strong>Dinal Dholiya</strong>
+      <nav>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="../">Software engineer</a>
+        <a href="mailto:dinaldholiya@gmail.com">Email</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <p class="kicker">Data</p>
+      <h1>Dinal Dholiya</h1>
+      <p class="role">Software Engineer · SQL, Python, and reporting pipelines</p>
+      <p class="lede">I clean, join, and check business and experiment data. At MasterSpas I cut monthly IP-lookup calls about 60% with Python and SQL, and I reconcile order and inventory data until the counts match production.</p>
+      <div class="actions">
+        <a class="btn primary" href="../Dinal_Resume_Data.pdf">Resume</a>
+        <a class="btn" href="https://github.com/DINAL11">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/dinal-dholiya/">LinkedIn</a>
+        <a class="btn" href="mailto:dinaldholiya@gmail.com">Email</a>
+      </div>
+    </div>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <article class="job">
+        <header><strong>MasterSpas</strong><span>Apr 2026 — Present</span></header>
+        <em>Software Engineer · Fort Wayne, IN</em>
+        <ul>
+          <li>Cut monthly IP-lookup calls about 60%, from 4 million to 1.5 million, with Python, SQL, and Redis caching.</li>
+          <li>Built Python tools that pull live business data and return cleaned results for sales and ops.</li>
+          <li>Reconciled order, inventory, and webhook data across live stores until system counts matched production.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><strong>CPI-NS Lab, University at Buffalo</strong><span>Jan 2024 — Aug 2025</span></header>
+        <em>Systems Performance Analyst · Buffalo, NY</em>
+        <ul>
+          <li>Built Python and SQL pipelines that collected experiment results under load.</li>
+          <li>Produced the graphs and data tables for the OSDI 2025 paper on distributed storage evaluation.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><strong>Zentrais</strong><span>Aug 2025 — Apr 2026</span></header>
+        <em>Software Engineer · Remote</em>
+        <ul>
+          <li>Built data-backed features with Python, REST APIs, and PostgreSQL.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><strong>University at Buffalo</strong><span>May 2025</span></header>
+        <em>B.S. Computer Science, minor in Data-Intensive Computing · GPA 3.5</em>
+      </article>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <article class="project">
+        <h3>Business data pipeline</h3>
+        <p>A Python and SQL pipeline that cleans and joins business tables for repeatable reporting. A bad input fails loudly instead of producing a quiet wrong total.</p>
+        <p class="meta">Python · SQL · ETL</p>
+        <div class="links"><a href="https://github.com/DINAL11/business-data-pipeline">GitHub</a></div>
+      </article>
+      <article class="project">
+        <h3>River forecasting</h3>
+        <p>LSTM models for 48-hour river stage on the Genesee, with the basin map and flood stages beside the model.</p>
+        <p class="meta">Python · TensorFlow · Pandas</p>
+        <div class="links"><a href="../project1.html">Case study</a></div>
+      </article>
+      <article class="project">
+        <h3>Health record insights</h3>
+        <p>Cleaned health records, modeled them, scaled the work with Spark, and shipped a Streamlit app.</p>
+        <p class="meta">PySpark · Python · Streamlit</p>
+        <div class="links"><a href="https://github.com/DINAL11/scalable-health-predictor">GitHub</a></div>
+      </article>
+
+      <details class="more">
+        <summary>More work</summary>
+        <div class="more-list">
+          <article>
+            <strong>Spark ML</strong>
+            <p>Classification and clustering pipelines on larger datasets. <a href="https://github.com/DINAL11/spark-data-processing">GitHub</a></p>
+          </article>
+          <article>
+            <strong>Penned</strong>
+            <p>Live dashboard with order, billing, and payout data across client, writer, and admin roles. <a href="https://app.penned.io">Live</a></p>
+          </article>
+          <article>
+            <strong>Compliar</strong>
+            <p>Crawl results queued for review, with a Flask API over the flagged pages. <a href="https://github.com/DINAL11/Compliar">GitHub</a></p>
+          </article>
+        </div>
+      </details>
+    </section>
+
+    <footer>Dinal Dholiya · Software Engineer · <a href="mailto:dinaldholiya@gmail.com">dinaldholiya@gmail.com</a></footer>
+  </main>
+  <script>
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const video = document.querySelector(".bg");
+      if (video) { video.pause(); video.removeAttribute("src"); video.load(); }
+    }
+  </script>
+</body>
+</html>
