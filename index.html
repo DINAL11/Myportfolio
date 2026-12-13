@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=7">
+  <link rel="stylesheet" href="site.css?v=10">
 </head>
 <body>
   <video class="bg" autoplay muted loop playsinline poster="wallpapers/dark.jpg" aria-hidden="true">
@@ -25,6 +25,7 @@
       <nav>
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
+        <a href="#ai">AI</a>
         <a href="#research">Research</a>
         <a href="#skills">Skills</a>
         <a href="#certificates">Certificates</a>
@@ -58,6 +59,7 @@
           <li>Maintain 4 to 5 production brand sites and 4 to 5 Shopify stores, including landing pages, scheduled sale pages, lead forms, and the product database.</li>
           <li>Built a PHP and MySQL geolocation cache on 3+ production sites, reducing monthly IP-lookup calls about 60%, from about 4 million to 1.5 million.</li>
           <li>Built Compliar in Python, Flask, and Playwright for dealer-site compliance checks, and developing monthly report automation for website, lead, review, and social metrics.</li>
+          <li>Built an AI agent that reviews dealer website copy for grammar, product names, and the independent-dealer disclaimer. The next step is connecting that agent to Compliar. AI is part of the day-to-day work on these tools.</li>
         </ul>
       </article>
       <article class="job">
@@ -68,6 +70,7 @@
           <li>Added Redis caching for repeated reads in the product codebase.</li>
           <li>Added unit tests in GitHub Actions so a failing check blocked merge before release.</li>
           <li>Deployed services on AWS with Docker so the local build matched the cloud build before release.</li>
+          <li>Used Cursor and Claude to draft and inspect code, then checked the result before it moved forward.</li>
         </ul>
       </article>
       <article class="job">
@@ -91,10 +94,12 @@
         </ul>
       </article>
       <article class="job">
-        <header><strong>University at Buffalo</strong><span>One year</span></header>
+        <header><strong>University at Buffalo</strong><span>Feb 2024 — Apr 2025</span></header>
         <em>Teaching Assistant, CSE 486 Distributed Systems · Buffalo, NY</em>
         <ul>
-          <li>Teaching assistant for CSE 486, Distributed Systems.</li>
+          <li>Led recitation and explained distributed systems topics, including concurrency, interprocess communication, naming, storage, and failure handling.</li>
+          <li>Graded student projects and gave written feedback on the submitted work.</li>
+          <li>Helped students work through questions on the course material and their project code.</li>
         </ul>
       </article>
       <article class="job">
@@ -142,6 +147,18 @@
           <div class="more-copy">
             <p>Compliar is a checker I built for dealer websites. It opens each page with Playwright and compares the brand name, product name, and colors with the values the site is supposed to show.</p>
             <p>A Flask service holds the run. The result is an HTML report and a PDF, so a reviewer can see what failed without opening every page again.</p>
+          </div>
+        </details>
+      </article>
+      <article class="project">
+        <h3>Dealer copy agent</h3>
+        <p>An AI agent for Compliar. It reads dealer page text and flags grammar, product-name, and disclaimer problems.</p>
+        <p class="meta">Copilot · prompt instructions · JSON</p>
+        <details class="fold">
+          <summary>More about this</summary>
+          <div class="more-copy">
+            <p>I built this agent to review dealer website copy. It receives the page text as JSON. It does not open the website itself, and it does not check colors.</p>
+            <p>It returns only high-confidence issues: spelling in sentences, grammar, wrong product or line names, and a missing or weak independent-dealer disclaimer. The next step is connecting the agent to Compliar so those findings can join the same report.</p>
           </div>
         </details>
       </article>
@@ -229,6 +246,30 @@
       </details>
     </section>
 
+    <section id="ai">
+      <h2>AI</h2>
+      <div class="panel">
+        <div class="record">
+          <div>
+            <strong>Tools</strong>
+            <span>Experience using Cursor, Claude, Copilot, Codex, Gemini, OpenAI, and Anthropic.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Currently studying</strong>
+            <span>Prompting and AI agents.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Prompt engineering</strong>
+            <span>DeepLearning.AI’s ChatGPT Prompt Engineering for Developers, Hugging Face’s AI Agents Course, and the Latent Space podcast.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="research">
       <h2>Research</h2>
       <div class="panel">
@@ -281,6 +322,10 @@
         <div class="skill">
           <h3>Cloud and tools</h3>
           <div class="chips"><span>AWS</span><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Linux</span></div>
+        </div>
+        <div class="skill">
+          <h3>AI</h3>
+          <div class="chips"><span>Cursor</span><span>Claude</span><span>Copilot</span><span>Codex</span><span>Gemini</span><span>OpenAI</span><span>Anthropic</span></div>
         </div>
       </div>
     </section>

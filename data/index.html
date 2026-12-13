@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../site.css?v=7">
+  <link rel="stylesheet" href="../site.css?v=10">
 </head>
 <body>
   <video class="bg" autoplay muted loop playsinline poster="../wallpapers/dark.jpg" aria-hidden="true">
@@ -22,6 +22,7 @@
       <nav>
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
+        <a href="#ai">AI</a>
         <a href="#research">Research</a>
         <a href="#skills">Skills</a>
         <a href="#certificates">Certificates</a>
@@ -56,6 +57,7 @@
           <li>Maintain the product database used for site model specifications, and the lead records created by discount and lead forms.</li>
           <li>Developing monthly report automation that extracts website, lead, review, and social metrics into CSV files.</li>
           <li>Built Compliar to persist dealer-site compliance findings for review and export.</li>
+          <li>Built an AI agent that reviews dealer page text and returns grammar, product-name, and disclaimer findings as JSON. The next step is connecting it to Compliar.</li>
         </ul>
       </article>
       <article class="job">
@@ -76,6 +78,7 @@
           <li>Added unit tests in GitHub Actions so a failing check blocked merge before release.</li>
           <li>Deployed those services on AWS with Docker so the local build matched the cloud build before release.</li>
           <li>Documented API field changes so the next data check could reuse the same path.</li>
+          <li>Used Cursor and Claude to draft and inspect code, then checked the result before it moved forward.</li>
         </ul>
       </article>
       <article class="job">
@@ -89,10 +92,12 @@
         </ul>
       </article>
       <article class="job">
-        <header><strong>University at Buffalo</strong><span>One year</span></header>
+        <header><strong>University at Buffalo</strong><span>Feb 2024 — Apr 2025</span></header>
         <em>Teaching Assistant, CSE 486 Distributed Systems · Buffalo, NY</em>
         <ul>
-          <li>Teaching assistant for CSE 486, Distributed Systems.</li>
+          <li>Led recitation and explained distributed systems topics, including concurrency, interprocess communication, naming, storage, and failure handling.</li>
+          <li>Graded student projects and gave written feedback on the submitted work.</li>
+          <li>Helped students work through questions on the course material and their project code.</li>
         </ul>
       </article>
       <article class="job">
@@ -152,6 +157,18 @@
           </div>
         </details>
       </article>
+      <article class="project">
+        <h3>Dealer copy agent</h3>
+        <p>An AI agent that reads dealer page text and returns structured findings for a later Compliar report.</p>
+        <p class="meta">Copilot · prompt instructions · JSON</p>
+        <details class="fold">
+          <summary>More about this</summary>
+          <div class="more-copy">
+            <p>The agent receives page text as JSON and returns a fixed list of issues. It looks for grammar, product names, and the independent-dealer disclaimer.</p>
+            <p>The next step is connecting that list to Compliar so a reviewer can open the agent findings with the rest of the report.</p>
+          </div>
+        </details>
+      </article>
 
       <details class="more">
         <summary>More work</summary>
@@ -198,6 +215,30 @@
           </article>
         </div>
       </details>
+    </section>
+
+    <section id="ai">
+      <h2>AI</h2>
+      <div class="panel">
+        <div class="record">
+          <div>
+            <strong>Tools</strong>
+            <span>Experience using Cursor, Claude, Copilot, Codex, Gemini, OpenAI, and Anthropic.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Currently studying</strong>
+            <span>Prompting and AI agents.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Prompt engineering</strong>
+            <span>DeepLearning.AI’s ChatGPT Prompt Engineering for Developers, Hugging Face’s AI Agents Course, and the Latent Space podcast.</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="research">
@@ -248,6 +289,10 @@
         <div class="skill">
           <h3>Tools</h3>
           <div class="chips"><span>Git</span><span>Linux</span><span>Flask</span><span>REST APIs</span></div>
+        </div>
+        <div class="skill">
+          <h3>AI</h3>
+          <div class="chips"><span>Cursor</span><span>Claude</span><span>Copilot</span><span>Codex</span><span>Gemini</span><span>OpenAI</span><span>Anthropic</span></div>
         </div>
       </div>
     </section>
