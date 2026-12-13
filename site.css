@@ -108,9 +108,12 @@ h2 {
 }
 .job strong, .project h3 { font-size: 18px; margin: 0; }
 .job span, .job em, .meta { color: var(--muted); font-style: normal; font-size: 14px; }
-.job ul, .job ol { margin: 10px 0 0; padding-left: 22px; color: #e7eef8; }
-.job li { margin: 0 0 8px; }
+.job ul, .job ol { margin: 10px 0 0; padding-left: 18px; color: #e7eef8; }
+.job li { margin: 0 0 6px; }
 .job li:last-child { margin-bottom: 0; }
+.job ul.courses { list-style: none; padding-left: 0; }
+.job ul.courses li { margin: 0; padding: 7px 0; border-top: 1px solid var(--line); }
+.job ul.courses strong { color: #fff; font-weight: 650; }
 .project p { margin: 8px 0; color: #e7eef8; }
 .links { display: flex; gap: 14px; }
 .links a { font-weight: 600; text-decoration: none; }
