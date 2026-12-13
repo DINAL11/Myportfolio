@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=5">
+  <link rel="stylesheet" href="site.css?v=7">
 </head>
 <body>
   <video class="bg" autoplay muted loop playsinline poster="wallpapers/dark.jpg" aria-hidden="true">
@@ -25,6 +25,10 @@
       <nav>
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#activities">Activities</a>
         <a href="Dinal_Resume_SoftwareEngineer.pdf">Resume</a>
         <a href="https://github.com/DINAL11">GitHub</a>
         <a href="LORs.pdf">LORs</a>
@@ -87,20 +91,30 @@
         </ul>
       </article>
       <article class="job">
+        <header><strong>University at Buffalo</strong><span>One year</span></header>
+        <em>Teaching Assistant, CSE 486 Distributed Systems · Buffalo, NY</em>
+        <ul>
+          <li>Teaching assistant for CSE 486, Distributed Systems.</li>
+        </ul>
+      </article>
+      <article class="job">
         <header><strong>University at Buffalo</strong><span>May 2025</span></header>
         <em>B.S. Computer Science · Data-Intensive Computing certificate · GPA 3.5</em>
-        <ul class="courses">
-          <li><strong>CSE 250</strong> Data Structures — lists, trees, graphs, hashing, and sorting</li>
-          <li><strong>CSE 331</strong> Algorithms and Complexity — greedy methods, divide and conquer, dynamic programming</li>
-          <li><strong>CSE 305</strong> Programming Languages — object-oriented, functional, and logic paradigms</li>
-          <li><strong>CSE 220</strong> Systems Programming — memory layout, system calls, and program interfaces</li>
-          <li><strong>CSE 341</strong> Computer Organization — instruction sets, pipelining, and memory hierarchy</li>
-          <li><strong>CSE 486</strong> Distributed Systems — concurrency, communication, storage, and naming</li>
-          <li><strong>CSE 487</strong> Data-Intensive Computing — large-scale storage, MapReduce, and fault tolerance</li>
-          <li><strong>CSE 442</strong> Software Engineering — lifecycle, testing, and a real-world project</li>
-          <li><strong>CSE 368</strong> Artificial Intelligence — programming solutions to AI problems</li>
-          <li><strong>CSE 429</strong> Algorithms for Modern Computing — multicore, GPU, and cluster systems</li>
-        </ul>
+        <details class="fold">
+          <summary>Coursework</summary>
+          <ul class="courses">
+            <li><strong>CSE 250</strong> Data Structures — lists, trees, graphs, hashing, and sorting</li>
+            <li><strong>CSE 331</strong> Algorithms and Complexity — greedy methods, divide and conquer, dynamic programming</li>
+            <li><strong>CSE 305</strong> Programming Languages — object-oriented, functional, and logic paradigms</li>
+            <li><strong>CSE 220</strong> Systems Programming — memory layout, system calls, and program interfaces</li>
+            <li><strong>CSE 341</strong> Computer Organization — instruction sets, pipelining, and memory hierarchy</li>
+            <li><strong>CSE 486</strong> Distributed Systems — concurrency, communication, storage, and naming</li>
+            <li><strong>CSE 487</strong> Data-Intensive Computing — large-scale storage, MapReduce, and fault tolerance</li>
+            <li><strong>CSE 442</strong> Software Engineering — lifecycle, testing, and a real-world project</li>
+            <li><strong>CSE 368</strong> Artificial Intelligence — programming solutions to AI problems</li>
+            <li><strong>CSE 429</strong> Algorithms for Modern Computing — multicore, GPU, and cluster systems</li>
+          </ul>
+        </details>
       </article>
     </section>
 
@@ -108,37 +122,56 @@
       <h2>Selected work</h2>
       <article class="project">
         <h3>Legacy Whirlpool</h3>
-        <p>Dealer website rebuild and rebrand. Product pages load model specifications from MySQL.</p>
+        <p>A rebuilt dealer website for Legacy Whirlpool. Product pages load the model details a shopper needs.</p>
         <p class="meta">PHP · MySQL · HTML · CSS · JavaScript</p>
         <div class="links"><a href="https://legacywhirlpool.com">Live</a></div>
+        <details class="fold">
+          <summary>More about this</summary>
+          <div class="more-copy">
+            <p>This is the dealer website I rebuilt and rebranded for Legacy Whirlpool. The pages are PHP, MySQL, HTML, CSS, and JavaScript. A shopper uses the site to find a model and the details that belong to it.</p>
+            <p>Product pages read the model specifications from MySQL, so the public pages stay tied to the product records. The site is live.</p>
+          </div>
+        </details>
       </article>
       <article class="project">
         <h3>Compliar</h3>
-        <p>Dealer-site compliance crawler. Validates brand names, product names, and colors, then renders an HTML report and PDF.</p>
+        <p>A checker for dealer websites. It looks for brand, product, and color mistakes and writes a report.</p>
         <p class="meta">Python · Flask · Playwright</p>
+        <details class="fold">
+          <summary>More about this</summary>
+          <div class="more-copy">
+            <p>Compliar is a checker I built for dealer websites. It opens each page with Playwright and compares the brand name, product name, and colors with the values the site is supposed to show.</p>
+            <p>A Flask service holds the run. The result is an HTML report and a PDF, so a reviewer can see what failed without opening every page again.</p>
+          </div>
+        </details>
       </article>
       <article class="project">
         <h3>Monthly report automation</h3>
-        <p>In progress. Monthly extraction of GA4, lead, review, and social metrics into CSV files for marketing reporting.</p>
+        <p>In progress. A monthly pull of website, lead, review, and social numbers into CSV files.</p>
         <p class="meta">Python · GA4 · lead data · reviews · social</p>
+        <details class="fold">
+          <summary>More about this</summary>
+          <div class="more-copy">
+            <p>This work is still in progress. The goal is a monthly pull of the numbers used in the marketing report, instead of collecting each source by hand.</p>
+            <p>The scripts gather GA4 traffic, lead records, review data, and social metrics. The output is a set of CSV files that can be used for the report.</p>
+          </div>
+        </details>
       </article>
       <article class="project">
-        <div class="project-top"><h3>Penned</h3></div>
-        <p>Multi-role publishing dashboard for client orders, writer submissions, admin assignment, and payouts.</p>
+        <h3>Penned</h3>
+        <p>A live publishing dashboard. Clients place orders, writers submit work, and admins assign jobs and payouts.</p>
         <p class="meta">Next.js · TypeScript · Supabase · Stripe · Resend</p>
         <div class="links">
           <a href="https://app.penned.io">Live</a>
           <a href="https://github.com/Penned-Dashboard/penned">GitHub</a>
         </div>
-      </article>
-      <article class="project">
-        <h3>Documents</h3>
-        <p>Resume, source repositories, and letters of recommendation.</p>
-        <div class="links">
-          <a href="Dinal_Resume_SoftwareEngineer.pdf">Resume</a>
-          <a href="https://github.com/DINAL11">GitHub</a>
-          <a href="LORs.pdf">LORs</a>
-        </div>
+        <details class="fold">
+          <summary>More about this</summary>
+          <div class="more-copy">
+            <p>Penned is a live publishing dashboard. A client places an order, a writer submits the work, and an admin assigns the job and handles the payout.</p>
+            <p>The three roles share the same order record. Supabase stores it, Stripe handles checkout, and Resend sends the mail. The dashboard is live.</p>
+          </div>
+        </details>
       </article>
 
       <details class="more">
@@ -147,29 +180,188 @@
           <article>
             <strong>Distributed file storage</strong>
             <p>Fault-tolerant storage with consistent hashing, replication, and a REST API. <a href="https://github.com/DINAL11/Distributed-File-Storage-System">GitHub</a></p>
+            <details class="fold">
+              <summary>More about this</summary>
+              <div class="more-copy"><p>A Java storage service. Files are placed with consistent hashing, copied for fault tolerance, and reached through a REST API.</p></div>
+            </details>
           </article>
           <article>
             <strong>Enclave firewall</strong>
             <p>A Go manager that syncs nftables rules and checks network policy inside containers. <a href="https://github.com/DINAL11/dinal-efw-challenge">GitHub</a></p>
+            <details class="fold">
+              <summary>More about this</summary>
+              <div class="more-copy"><p>The manager keeps nftables rules in sync and checks whether container traffic matches the network policy.</p></div>
+            </details>
           </article>
           <article>
             <strong>Business data pipeline</strong>
             <p>Python and SQL pipeline that cleans and joins business tables for repeatable reporting. <a href="https://github.com/DINAL11/business-data-pipeline">GitHub</a></p>
+            <details class="fold">
+              <summary>More about this</summary>
+              <div class="more-copy"><p>The pipeline reads business tables, cleans them, and joins them so the same reporting query can be run again.</p></div>
+            </details>
           </article>
           <article>
             <strong>Distributed storage evaluation</strong>
             <p>Experiment pipelines and result charts for the OSDI 2025 write-up. <a href="project2.html">Write-up</a></p>
+            <details class="fold">
+              <summary>More about this</summary>
+              <div class="more-copy"><p>The lab evaluated distributed storage under load. I produced the result data and the charts used in the OSDI 2025 write-up.</p></div>
+            </details>
           </article>
           <article>
             <strong>River forecasting</strong>
             <p>LSTM models for 48-hour river stage on the Genesee. <a href="project1.html">Case study</a></p>
+            <details class="fold">
+              <summary>More about this</summary>
+              <div class="more-copy"><p>The models forecast river stage up to 48 hours ahead at Genesee gauges. The case study shows the basin map and flood stages next to the forecast.</p></div>
+            </details>
           </article>
           <article>
             <strong>Focus dashboard</strong>
             <p>Pomodoro, habits, and a journal that stay in the browser. <a href="https://github.com/DINAL11/focus-dashboard">GitHub</a></p>
+            <details class="fold">
+              <summary>More about this</summary>
+              <div class="more-copy"><p>A personal dashboard for a Pomodoro timer, habits, and a journal. The records stay in the browser.</p></div>
+            </details>
           </article>
         </div>
       </details>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <div class="panel">
+        <div class="record">
+          <div>
+            <strong>OSDI 2025 paper</strong>
+            <span>Result Producer. Enabling easy, correct, and reproducible evaluation of distributed storage systems.</span>
+          </div>
+          <a href="project2.html">Write-up</a>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Increasing violent crime rates in the U.S. and India</strong>
+            <span>A comparison of the trends in both countries.</span>
+          </div>
+          <a href="https://docs.google.com/document/d/1xpMvZXTJUJYT4ZzXp7xuduG8eJOMQbSY/edit" target="_blank" rel="noopener">Read</a>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Cyber security threats on campus</strong>
+            <span>A recommendation report for campus security.</span>
+          </div>
+          <a href="https://drive.google.com/file/d/1grgy6tWApfU4DDsGl7enZoCpXud7Is_W/view" target="_blank" rel="noopener">Read</a>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Campus security poster</strong>
+            <span>The same campus security recommendations, as a poster.</span>
+          </div>
+          <a href="EAS360%20Poster.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="panel">
+        <div class="skill">
+          <h3>Languages</h3>
+          <div class="chips"><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>PHP</span><span>SQL</span><span>C++</span><span>Java</span><span>Go</span><span>HTML</span><span>CSS</span></div>
+        </div>
+        <div class="skill">
+          <h3>Web and product</h3>
+          <div class="chips"><span>React</span><span>Next.js</span><span>Node.js</span><span>Flask</span><span>REST APIs</span><span>Shopify</span></div>
+        </div>
+        <div class="skill">
+          <h3>Data</h3>
+          <div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>Redis</span><span>Pandas</span><span>Spark</span><span>TensorFlow</span></div>
+        </div>
+        <div class="skill">
+          <h3>Cloud and tools</h3>
+          <div class="chips"><span>AWS</span><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Linux</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <h2>Certificates</h2>
+      <div class="panel">
+        <div class="record">
+          <div><strong>Data-Intensive Computing certificate</strong><span>University at Buffalo · May 2025</span></div>
+        </div>
+        <div class="record">
+          <div><strong>Google Data Analytics Professional Certificate</strong><span>Coursera · January 2025</span></div>
+          <a href="certificates/google-data-analytics.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+        <div class="record">
+          <div><strong>Google Business Intelligence Certificate</strong><span>Coursera · February 2025</span></div>
+          <a href="certificates/google-business-intelligence.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+        <div class="record">
+          <div><strong>Data Analytics Essentials</strong><span>Coursera, authorized by IBM · February 2025</span></div>
+          <a href="certificates/ibm-data-analytics-essentials.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+        <div class="record">
+          <div><strong>AWS Educate Introduction to Generative AI</strong><span>Amazon Web Services · May 2025</span></div>
+          <a href="https://www.credly.com/badges/47f3a260-e4dc-4d2b-bb43-c2749359c380/public_url" target="_blank" rel="noopener">Verify</a>
+        </div>
+        <div class="record">
+          <div><strong>Advanced Software Engineering Virtual Experience</strong><span>Walmart, via Forage · August 2023</span></div>
+          <a href="certificates/walmart-advanced-software-engineering.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+        <div class="record">
+          <div><strong>Software Engineering Virtual Experience</strong><span>JPMorgan Chase, via Forage · August 2023</span></div>
+          <a href="certificates/jpmorgan-software-engineering.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+        <div class="record">
+          <div><strong>Navigating a Career in Amazon as a First-Generation Professional</strong><span>Amazon University Ops Recruiting · November 2022</span></div>
+          <a href="certificates/amazon-career.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities">
+      <h2>Activities</h2>
+      <div class="panel">
+        <div class="record">
+          <div>
+            <strong>World Hindi Foundation</strong>
+            <span>Volunteer. Built curriculum and class study material, and taught Hindi language and culture. Scholarship awardee.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>Data annotation</strong>
+            <span>About one year of annotation work.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>National player</strong>
+            <span>Football and roller skating.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>SEAS peer mentor</strong>
+            <span>University at Buffalo. Academic guidance and career mentoring for other engineering students.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>UB Hacking publicity</strong>
+            <span>Content and outreach for the campus hackathon.</span>
+          </div>
+        </div>
+        <div class="record">
+          <div>
+            <strong>STEM outreach</strong>
+            <span>Programs with schools and partner organizations.</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <footer>Dinal Dholiya · Software Engineer · <a href="mailto:dinaldholiya@gmail.com">dinaldholiya@gmail.com</a></footer>
