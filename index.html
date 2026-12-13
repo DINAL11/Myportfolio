@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=1">
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
   <video class="bg" autoplay muted loop playsinline poster="wallpapers/dark.jpg" aria-hidden="true">
@@ -33,7 +33,6 @@
       <p class="kicker">Software Engineer</p>
       <h1>Dinal Dholiya</h1>
       <p class="role">Software Engineer at MasterSpas · Fort Wayne, open to relocate</p>
-      <p class="lede">I build and maintain production websites and internal tools at MasterSpas. I rebuilt the Legacy Whirlpool dealer site, and I keep the sale pages, lead forms, and product data working on the live sites.</p>
       <div class="actions">
         <a class="btn primary" href="Dinal_Resume_SoftwareEngineer.pdf">Resume</a>
         <a class="btn" href="https://github.com/DINAL11">GitHub</a>
@@ -48,12 +47,13 @@
         <header><strong>MasterSpas</strong><span>Apr 2026 — Present</span></header>
         <em>Software Engineer · Fort Wayne, IN</em>
         <ul>
-          <li>Rebuilt and rebranded the Legacy Whirlpool dealer website. I owned that work, with a little help from senior developers.</li>
-          <li>Maintain four to five live brand sites and four to five Shopify stores, including landing pages, page changes, and the store sales workflow.</li>
-          <li>Put sale pages and discount forms on the sites for each sale, then take them down when the sale ends. Form submissions are saved in the lead database so sales can follow up.</li>
-          <li>Built an IP-lookup cache in PHP and MySQL on 3+ live sites. A saved row is reused for 24 hours, and bots skip the lookup. Monthly calls fell about 60%, from about 4 million to 1.5 million.</li>
-          <li>Maintain the product database the brand sites use for model specs and related product details.</li>
-          <li>Built Compliar, a Python tool that crawls a dealer site and checks brand names, product names, and colors. I am also building monthly report scripts that pull website, lead, review, and social numbers for marketing.</li>
+          <li>Rebuilt and rebranded the Legacy Whirlpool dealer website in PHP, MySQL, HTML, CSS, and JavaScript.</li>
+          <li>Maintain four to five production brand sites and four to five Shopify stores, including landing pages and sales workflows.</li>
+          <li>Launch and retire scheduled sale pages and discount forms, and write submissions to the lead database for sales follow-up.</li>
+          <li>Built a PHP and MySQL geolocation cache on 3+ production sites, reducing monthly IP-lookup calls about 60%, from about 4 million to 1.5 million.</li>
+          <li>Maintain the product database that supplies model specifications to the brand sites.</li>
+          <li>Built Compliar in Python, Flask, and Playwright to crawl dealer sites and validate brand names, product names, and colors.</li>
+          <li>Developing monthly report automation that extracts website, lead, review, and social metrics into CSV files.</li>
         </ul>
       </article>
       <article class="job">
@@ -82,23 +82,23 @@
       <h2>Selected work</h2>
       <article class="project">
         <h3>Legacy Whirlpool</h3>
-        <p>Rebuilt and rebranded this dealer website. Product pages read model details from the product database, and the site uses the same lead-form and IP-lookup work as the other brand sites.</p>
+        <p>Dealer website rebuild and rebrand. Product pages load model specifications from MySQL.</p>
         <p class="meta">PHP · MySQL · HTML · CSS · JavaScript</p>
         <div class="links"><a href="https://legacywhirlpool.com">Live</a></div>
       </article>
       <article class="project">
         <h3>Compliar</h3>
-        <p>Internal dealer-site checker. Enter one URL, crawl the pages with a headless browser, and check brand names, product names, and colors. The result is an HTML report and a PDF.</p>
+        <p>Dealer-site compliance crawler. Validates brand names, product names, and colors, then renders an HTML report and PDF.</p>
         <p class="meta">Python · Flask · Playwright</p>
       </article>
       <article class="project">
         <h3>Monthly report automation</h3>
-        <p>In progress. Python scripts pull monthly website, lead, review, and social numbers into CSV files so the marketing report is assembled from the same sources each month.</p>
+        <p>In progress. Monthly extraction of GA4, lead, review, and social metrics into CSV files for marketing reporting.</p>
         <p class="meta">Python · GA4 · lead data · reviews · social</p>
       </article>
       <article class="project">
         <div class="project-top"><h3>Penned</h3></div>
-        <p>Live publishing dashboard for a content company. Clients order and review work, writers claim and submit jobs, and admins assign orders and track payouts. I built the dashboard and took it through launch feedback with the founder.</p>
+        <p>Multi-role publishing dashboard for client orders, writer submissions, admin assignment, and payouts.</p>
         <p class="meta">Next.js · TypeScript · Supabase · Stripe · Resend</p>
         <div class="links">
           <a href="https://app.penned.io">Live</a>

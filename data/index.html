@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../site.css?v=1">
+  <link rel="stylesheet" href="../site.css?v=2">
 </head>
 <body>
   <video class="bg" autoplay muted loop playsinline poster="../wallpapers/dark.jpg" aria-hidden="true">
@@ -31,7 +31,6 @@
       <p class="kicker">Data</p>
       <h1>Dinal Dholiya</h1>
       <p class="role">Software Engineer · SQL, Python, and reporting pipelines</p>
-      <p class="lede">I work with the product, lead, and lookup data behind the MasterSpas sites. I also pull monthly website, lead, review, and social numbers for the marketing report.</p>
       <div class="actions">
         <a class="btn primary" href="../Dinal_Resume_Data.pdf">Resume</a>
         <a class="btn" href="https://github.com/DINAL11">GitHub</a>
@@ -46,10 +45,10 @@
         <header><strong>MasterSpas</strong><span>Apr 2026 — Present</span></header>
         <em>Software Engineer · Fort Wayne, IN</em>
         <ul>
-          <li>Built an IP-lookup cache in PHP and MySQL on 3+ live sites. Monthly lookup calls fell about 60%, from about 4 million to 1.5 million, because repeat visits read a saved row instead of calling the API again.</li>
-          <li>Maintain the product database the brand sites use for model specs, and the lead records written when someone submits a discount or lead form.</li>
-          <li>Building monthly report scripts that pull website, lead, review, and social numbers into CSV files for marketing.</li>
-          <li>Built Compliar so dealer-site checks are saved as findings a person can review, instead of a one-off page read.</li>
+          <li>Built a PHP and MySQL geolocation cache on 3+ production sites, reducing monthly IP-lookup calls about 60%, from about 4 million to 1.5 million.</li>
+          <li>Maintain the product database used for site model specifications, and the lead records created by discount and lead forms.</li>
+          <li>Developing monthly report automation that extracts website, lead, review, and social metrics into CSV files.</li>
+          <li>Built Compliar to persist dealer-site compliance findings for review and export.</li>
         </ul>
       </article>
       <article class="job">
@@ -77,12 +76,12 @@
       <h2>Selected work</h2>
       <article class="project">
         <h3>Monthly report automation</h3>
-        <p>In progress. Python scripts pull GA4 website numbers, lead counts, review data, and social metrics into CSV files for the monthly marketing report.</p>
+        <p>In progress. Monthly extraction of GA4, lead, review, and social metrics into CSV files.</p>
         <p class="meta">Python · GA4 · lead data · reviews · social</p>
       </article>
       <article class="project">
         <h3>IP-lookup cache</h3>
-        <p>PHP and MySQL cache for visitor geolocation. A saved row lasts 24 hours, bots skip the lookup, and monthly API calls fell about 60% on 3+ live sites.</p>
+        <p>Geolocation cache with a 24-hour TTL. Reduced monthly IP-lookup calls about 60% on 3+ production sites.</p>
         <p class="meta">PHP · MySQL · ipapi</p>
       </article>
       <article class="project">
@@ -105,7 +104,7 @@
           </article>
           <article>
             <strong>Compliar</strong>
-            <p>Dealer-site checks saved as findings a person can review, with an HTML report and a PDF.</p>
+            <p>Persisted dealer-site compliance findings, with HTML and PDF export.</p>
           </article>
           <article>
             <strong>Business data pipeline</strong>
