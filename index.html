@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dinal Dholiya — Software Engineer</title>
-  <meta name="description" content="Dinal Dholiya, software engineer at MasterSpas in Fort Wayne. Production Python, TypeScript, and SQL.">
+  <meta name="description" content="Dinal Dholiya, software engineer at MasterSpas in Fort Wayne. Brand sites, Shopify stores, lead forms, and internal Python tools.">
   <meta name="theme-color" content="#071018">
   <meta property="og:title" content="Dinal Dholiya — Software Engineer">
-  <meta property="og:description" content="Software engineer at MasterSpas. Production Python, TypeScript, and SQL.">
+  <meta property="og:description" content="Software engineer at MasterSpas. Brand sites, Shopify stores, lead forms, and internal tools.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +33,7 @@
       <p class="kicker">Software Engineer</p>
       <h1>Dinal Dholiya</h1>
       <p class="role">Software Engineer at MasterSpas · Fort Wayne, open to relocate</p>
-      <p class="lede">I build and fix production software in Python, TypeScript, and SQL. At MasterSpas I cut monthly IP-lookup calls about 60%, from 4 million to 1.5 million, across 10+ live sites.</p>
+      <p class="lede">I build and maintain production websites and internal tools at MasterSpas. I rebuilt the Legacy Whirlpool dealer site, and I keep the sale pages, lead forms, and product data working on the live sites.</p>
       <div class="actions">
         <a class="btn primary" href="Dinal_Resume_SoftwareEngineer.pdf">Resume</a>
         <a class="btn" href="https://github.com/DINAL11">GitHub</a>
@@ -48,9 +48,12 @@
         <header><strong>MasterSpas</strong><span>Apr 2026 — Present</span></header>
         <em>Software Engineer · Fort Wayne, IN</em>
         <ul>
-          <li>Cut monthly IP-lookup calls about 60% with Python, SQL, and Redis caching on 10+ production sites.</li>
-          <li>Owned order and inventory webhook reliability across live stores, and fixed third-party API failures.</li>
-          <li>Built Python tools on Anthropic and OpenAI APIs that pull live business data and return cleaned results for sales and ops.</li>
+          <li>Rebuilt and rebranded the Legacy Whirlpool dealer website. I owned that work, with a little help from senior developers.</li>
+          <li>Maintain four to five live brand sites and four to five Shopify stores, including landing pages, page changes, and the store sales workflow.</li>
+          <li>Put sale pages and discount forms on the sites for each sale, then take them down when the sale ends. Form submissions are saved in the lead database so sales can follow up.</li>
+          <li>Built an IP-lookup cache in PHP and MySQL on 3+ live sites. A saved row is reused for 24 hours, and bots skip the lookup. Monthly calls fell about 60%, from about 4 million to 1.5 million.</li>
+          <li>Maintain the product database the brand sites use for model specs and related product details.</li>
+          <li>Built Compliar, a Python tool that crawls a dealer site and checks brand names, product names, and colors. I am also building monthly report scripts that pull website, lead, review, and social numbers for marketing.</li>
         </ul>
       </article>
       <article class="job">
@@ -78,6 +81,22 @@
     <section id="work">
       <h2>Selected work</h2>
       <article class="project">
+        <h3>Legacy Whirlpool</h3>
+        <p>Rebuilt and rebranded this dealer website. Product pages read model details from the product database, and the site uses the same lead-form and IP-lookup work as the other brand sites.</p>
+        <p class="meta">PHP · MySQL · HTML · CSS · JavaScript</p>
+        <div class="links"><a href="https://legacywhirlpool.com">Live</a></div>
+      </article>
+      <article class="project">
+        <h3>Compliar</h3>
+        <p>Internal dealer-site checker. Enter one URL, crawl the pages with a headless browser, and check brand names, product names, and colors. The result is an HTML report and a PDF.</p>
+        <p class="meta">Python · Flask · Playwright</p>
+      </article>
+      <article class="project">
+        <h3>Monthly report automation</h3>
+        <p>In progress. Python scripts pull monthly website, lead, review, and social numbers into CSV files so the marketing report is assembled from the same sources each month.</p>
+        <p class="meta">Python · GA4 · lead data · reviews · social</p>
+      </article>
+      <article class="project">
         <div class="project-top"><h3>Penned</h3></div>
         <p>Live publishing dashboard for a content company. Clients order and review work, writers claim and submit jobs, and admins assign orders and track payouts. I built the dashboard and took it through launch feedback with the founder.</p>
         <p class="meta">Next.js · TypeScript · Supabase · Stripe · Resend</p>
@@ -85,18 +104,6 @@
           <a href="https://app.penned.io">Live</a>
           <a href="https://github.com/Penned-Dashboard/penned">GitHub</a>
         </div>
-      </article>
-      <article class="project">
-        <h3>Compliar</h3>
-        <p>A Python service that crawls dealer sites, checks brand and disclaimer rules, and holds failures for a person to review.</p>
-        <p class="meta">Python · Playwright · Flask</p>
-        <div class="links"><a href="https://github.com/DINAL11/Compliar">GitHub</a></div>
-      </article>
-      <article class="project">
-        <h3>Distributed storage evaluation</h3>
-        <p>Experiment pipelines and result charts for evaluating distributed storage systems under load, used for the OSDI 2025 write-up.</p>
-        <p class="meta">C++ · Python · CloudLab · SQL</p>
-        <div class="links"><a href="project2.html">Write-up</a></div>
       </article>
 
       <details class="more">
@@ -113,6 +120,10 @@
           <article>
             <strong>Business data pipeline</strong>
             <p>Python and SQL pipeline that cleans and joins business tables for repeatable reporting. <a href="https://github.com/DINAL11/business-data-pipeline">GitHub</a></p>
+          </article>
+          <article>
+            <strong>Distributed storage evaluation</strong>
+            <p>Experiment pipelines and result charts for the OSDI 2025 write-up. <a href="project2.html">Write-up</a></p>
           </article>
           <article>
             <strong>River forecasting</strong>
